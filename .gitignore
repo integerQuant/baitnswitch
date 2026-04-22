@@ -1,0 +1,11 @@
+build/
+.cache/
+sdkconfig
+sdkconfig.old
+
+# Local editor and OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store

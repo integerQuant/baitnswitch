@@ -1,0 +1,56 @@
+menu "BaitnSwitch"
+
+config BAITNSWITCH_MIN_BATTERY_MV
+    int "Minimum battery threshold (mV)"
+    range 3300 4200
+    default 3600
+
+config BAITNSWITCH_MIN_FREE_HEAP_BYTES
+    int "Minimum free heap (bytes)"
+    range 16384 524288
+    default 163840
+
+config BAITNSWITCH_MIN_LARGEST_BLOCK_BYTES
+    int "Minimum largest allocatable block (bytes)"
+    range 4096 262144
+    default 32768
+
+config BAITNSWITCH_MAX_SESSION_FILE_BYTES
+    int "Maximum selected file size (bytes)"
+    range 4096 130392
+    default 130392
+
+config BAITNSWITCH_LOG_CAPACITY
+    int "In-memory log entry capacity"
+    range 32 512
+    default 128
+
+config BAITNSWITCH_ALLOW_UNKNOWN_BATTERY
+    bool "Allow session when battery reading is unavailable"
+    default n
+
+config BAITNSWITCH_ALLOW_SESSIONS_IN_THIS_BUILD
+    bool "Allow session start in this build"
+    default y
+
+config BAITNSWITCH_UART_PORT_NUM
+    int "External debug UART port number"
+    range 0 2
+    default 1
+
+config BAITNSWITCH_UART_BAUD_RATE
+    int "External debug UART baud rate"
+    range 9600 2000000
+    default 115200
+
+config BAITNSWITCH_BATTERY_DIVIDER_NUMERATOR
+    int "Battery divider numerator"
+    range 1 8
+    default 2
+
+config BAITNSWITCH_BATTERY_DIVIDER_DENOMINATOR
+    int "Battery divider denominator"
+    range 1 8
+    default 1
+
+endmenu

@@ -1,0 +1,18 @@
+idf_component_register(
+    SRCS
+        "backend.c"
+        "rcm_usb.c"
+        "rcm_exploit.c"
+        "intermezzo.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_adc
+        esp_timer
+        fatfs
+        freertos
+        mbedtls
+        sdmmc
+        usb
+)
